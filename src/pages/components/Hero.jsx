@@ -6,7 +6,6 @@ export default function Hero() {
     <section className="hero" id="home">
       <div className="page-width hero-grid">
         <div className="hero-copy">
-          <SectionLabel>COMMUNITY-LED · MSAMBWENI, KWALE</SectionLabel>
           <h1>
             Ideas grow when <em>people</em> are empowered.
           </h1>
