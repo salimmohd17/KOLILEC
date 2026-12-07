@@ -77,6 +77,14 @@ export default function Footer() {
           <span>© {new Date().getFullYear()} KOLILEC. All rights reserved.</span>
           <span>{organization.motto.toUpperCase()}</span>
           <a href={privacyRequest}>Privacy enquiries</a>
+          <a
+            className="footer-credit"
+            href="https://bms-techs.vercel.app"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Developed by BMS TECHS <ArrowUpRight size={13} />
+          </a>
         </div>
       </div>
     </footer>

@@ -1018,6 +1018,8 @@ h1, h2, h3, blockquote {
 .footer-link { display: inline-flex; align-items: center; gap: 8px; font-size: 12px; color: var(--lime); border-bottom: 1px solid rgba(200, 220, 145, 0.4); padding-bottom: 6px; }
 .footer-bottom { border-top: 1px solid rgba(226, 238, 225, 0.16); padding-top: 20px; display: flex; justify-content: space-between; gap: 20px; color: #9cb0a5; font-size: 10px; letter-spacing: 0.06em; }
 .footer-bottom a { color: var(--lime); }
+.footer-bottom .footer-credit { display: inline-flex; align-items: center; gap: 5px; border: 1px solid rgba(200, 220, 145, 0.5); border-radius: 999px; padding: 8px 12px; white-space: nowrap; transition: background 0.2s ease; }
+.footer-bottom .footer-credit:hover { background: rgba(200, 220, 145, 0.12); }
 
 /* Animations */
 @keyframes fade-up {
