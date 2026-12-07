@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kolilec.org/sitemap.xml
